@@ -14,7 +14,7 @@ Notice that the frontend and its backend are currently handled as one topic but 
 ## Milestone 2
 ### Mocked UI
 
-* User can log in
+* User can log in (with preconfigured accounts)
 * User can run tests
 
 ## Milestone 3
