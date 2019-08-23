@@ -3,7 +3,7 @@
 In the following you find a list of milestones with the expected features.
 Notice that the frontend and its backend are currently handled as one topic but have separately deployable artifacts.
 
-## Milestone 1
+## ~~Milestone 1~~ ✅
 ### Groundwork
 * Create frontend project
   * Configure Webpack, TSLint and Prettier
