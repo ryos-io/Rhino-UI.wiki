@@ -1,22 +1,30 @@
 # Roadmap
 
 In the following you find a list of milestones with the expected features.
-Notice that the frontend and its backend are currently handled as one project but have separately deployable artifacts.
+Notice that the frontend and its backend are currently handled as one topic but have separately deployable artifacts.
 
 ## Milestone 1
+### Groundwork
+* Create frontend project
+  * Configure Webpack, TSLint and Prettier
+  * Mock authentication in development mode
+  * Add simple logger
+* Create backend project
+
+## Milestone 2
 ### Mocked UI
 
 * User can log in
 * User can run tests
 
-## Milestone 2
+## Milestone 3
 ### Local development environment
 
 * Deployable artifacts
 * Setup local Kubernetes cluster
 * Deployment of the services into the local cluster (ui can speak with the backend)
 
-## Milestone 3
+## Milestone 4
 ### Backend implementation
 
 * Allows to log in
