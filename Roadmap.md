@@ -9,12 +9,15 @@ Notice that the frontend and its backend are currently handled as one topic but 
   * ~~Configure Webpack, TSLint and Prettier~~
   * ~~Mock authentication in development mode~~
   * ~~Add simple logger~~
+  * ~~Navigation exists~~
 * ~~Create backend project~~
 
 ## Milestone 2
 ### Mocked UI
 
 * ~~User can log in (with preconfigured accounts)~~
+* ~~Protected Routes forward to login page and are hidden for unauthenticated users~~
+* User is still logged in when refreshing the page
 * User can run tests
 
 ## Milestone 3
