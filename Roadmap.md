@@ -15,10 +15,9 @@ Notice that the frontend and its backend are currently handled as one topic but 
 ## Milestone 2
 ### Mocked UI
 
-* ~~User can log in (with preconfigured accounts)~~
+* ~~Unauthenticated user can log in~~
 * ~~Protected Routes forward to login page and are hidden for unauthenticated users~~
-* User is still logged in when refreshing the page
-* User can run tests
+* Authenticated user can run tests
 
 ## Milestone 3
 ### Local development environment
@@ -28,7 +27,13 @@ Notice that the frontend and its backend are currently handled as one topic but 
 * Deployment of the services into the local cluster (ui can speak with the backend)
 
 ## Milestone 4
-### Backend implementation
+### Mocked UI
 
-* Allows to log in
-* Allows to run a task in Kubernetes
+* Unauthenticated user can create new accounts
+
+### Backend integration
+
+* Unauthenticated user can create new accounts
+* Unauthenticated user can log in
+* Authenticated user is still logged in when refreshing the page
+* Authenticated user can run tests
