@@ -12,8 +12,8 @@ Notice that the frontend and its backend are currently handled as one topic but 
   * ~~Navigation exists~~
 * ~~Create backend project~~
 
-## Milestone 2
-### Mocked UI
+## ~~Milestone 2~~ ✅
+### ~~Mocked UI~~
 
 * ~~Unauthenticated user can log in~~
 * ~~Protected Routes forward to login page and are hidden for unauthenticated users~~
