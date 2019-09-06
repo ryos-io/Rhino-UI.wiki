@@ -17,7 +17,7 @@ Notice that the frontend and its backend are currently handled as one topic but 
 
 * ~~Unauthenticated user can log in~~
 * ~~Protected Routes forward to login page and are hidden for unauthenticated users~~
-* Authenticated user can run tests
+* ~~Authenticated user can run tests~~
 
 ## Milestone 3
 ### Local development environment
